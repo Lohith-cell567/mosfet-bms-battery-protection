@@ -98,3 +98,10 @@ Electronics & Embedded Systems Enthusiast
 
 ### 3. BMS Protection System Diagram
 ![Circuit Diagram](Images/WhatsApp%20Image%202026-12-04%20at%2016.14.58%20(1).jpeg)
+
+
+## 🎥 Project Demonstration
+
+▶️ **[Watch the Full Project Demonstration on YouTube](https://youtu.be/WrkKyKLdidA)**
+
+The video demonstrates the working MOSFET-based battery protection and switching system, including Arduino control, fault indication, and MOSFET switching.
