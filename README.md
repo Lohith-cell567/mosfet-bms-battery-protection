@@ -87,3 +87,14 @@ Possible future improvements include:
 **Lohith**
 
 Electronics & Embedded Systems Enthusiast
+
+## 📸 Project Gallery
+
+### 1. Complete Hardware Setup
+![Project Setup](Images/WhatsApp%20Image%202026-12-04%20at%2016.13.49.jpeg)
+
+### 2. Working Demonstration
+![Working Demo](Images/WhatsApp%20Image%202026-12-04%20at%2016.14.58.jpeg)
+
+### 3. BMS Protection System Diagram
+![Circuit Diagram](Images/WhatsApp%20Image%202026-12-04%20at%2016.14.58%20(1).jpeg)
